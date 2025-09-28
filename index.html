@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajat Aluminium</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: #333;
+            color: #fff;
+            padding-top: 30px;
+            min-height: 70px;
+            border-bottom: #0779e4 3px solid;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+        }
+
+        /* Hero Section */
+        #hero {
+            background: #fff;
+            color: #333;
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        #hero h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        /* Aluminium Section */
+        #aluminium-section {
+            padding: 20px 0;
+            background: #e6e6e6;
+        }
+
+        #aluminium-section h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            justify-items: center;
+        }
+
+        .photo-card {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            width: 100%;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Contact Section */
+        #contact-section {
+            background: #333;
+            color: #fff;
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        #contact-section h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            font-size: 1.2rem;
+            margin: 10px 0;
+        }
+
+        .contact-info a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+            header h1, #hero h2, #aluminium-section h2, #contact-section h2 {
+                font-size: 1.8rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Rajat Aluminium</h1>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h2>Your Trusted Partner in Aluminium Solutions</h2>
+            <p>High-quality aluminium sections for all your construction and design needs.</p>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="aluminium-section">
+        <div class="container">
+            <h2>Our Aluminium Sections</h2>
+            <div class="photo-grid">
+                <div class="photo-card">
+                    <img src="images/photo1.jpg" alt="Aluminium Section 1">
+                </div>
+                <div class="photo-card">
+                    <img src="images/photo2.jpg" alt="Aluminium Section 2">
+                </div>
+                <div class="photo-card">
+                    <img src="images/photo3.jpg" alt="Aluminium Section 3">
+                </div>
+                <div class="photo-card">
+                    <img src="images/photo4.jpg" alt="Aluminium Section 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <p><strong>Call or WhatsApp:</strong></p>
+                <p><a href="tel:8767545304">8767545304</a></p>
+                <p>Click below to start a WhatsApp chat directly:</p>
+                <p><a href="https://wa.me/918767545304" target="_blank">Chat on WhatsApp</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Rajat Aluminium. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
